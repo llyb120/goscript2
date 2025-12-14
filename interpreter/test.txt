@@ -1,0 +1,35 @@
+package main
+
+import "fmt"
+import "github.com/llyb120/goscript2/examples/code/a"
+
+type Person struct {
+	Name string `json:"name"`
+	Age  int    `json:"age"`
+}
+
+func (p Person) GetName() string {
+	return p.Name
+}
+
+func (p Person) GetAge() int {
+	return p.Age
+}
+
+var person = Person{Name: "John", Age: 30}
+
+
+type AAA struct {
+    A string `json:"a"`
+    B string `json:"b"`
+}
+
+func test() Person {
+	a.A()
+	res := a.AA[AAA](map[string]any {
+        "a":"hello",
+        "b":"world",
+    })
+	fmt.Println("generic result:", res)
+	return person
+}
